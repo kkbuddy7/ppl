@@ -1,5 +1,5 @@
 # PPL Practical Programs
-# ChatGPT https://chatgpt.com/share/6b153e65-f944-83ee-adc9-4dade330b86d
+[ChatGPT] (https://chatgpt.com/share/6b153e65-f944-83ee-adc9-4dade330b86d)
 | Control Structures 1 | Control Structures 2 | Strings 1 | Strings 2 | Array Lists | Array Lists & Map |
 |---|---|---|---|---|---|
 | [Avg.scala](https://github.com/kkbuddy7/ppl/blob/main/A1_control_struc_1/Avg.scala) | [Armstrong.scala](https://github.com/kkbuddy7/ppl/blob/main/A2_control_struc_2/Armstrong.scala) | [CharCount.scala](https://github.com/kkbuddy7/ppl/blob/main/A3_strings_1/CharCount.scala) | [AppendStrings.scala](https://github.com/kkbuddy7/ppl/blob/main/A4_strings_2/AppendStrings.scala) | [ArraySearch.scala](https://github.com/kkbuddy7/ppl/blob/main/A5_Array_lists/ArraySearch.scala) | [ArrayAverage.scala](https://github.com/kkbuddy7/ppl/blob/main/A6_Array_Lists_Map/ArrayAverage.scala) |
